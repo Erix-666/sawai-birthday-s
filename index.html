@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday TO MISS SAWAIRA GOBIKAPHOOL 🎉</title>
+
+  <style>
+    body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-align: center;
+    }
+
+    .page {
+      display: none;
+      width: 100%;
+      padding: 20px;
+    }
+
+    .page.active {
+      display: block;
+    }
+
+    .card {
+      background: rgba(0,0,0,0.35);
+      padding: 25px 18px;
+      border-radius: 20px;
+      max-width: 360px;
+      margin: auto;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 22px;
+      border: none;
+      border-radius: 30px;
+      background: #fff;
+      color: #ff416c;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    /* ✅ VIDEO — ORIGINAL SIZE */
+    video {
+      max-width: 100%;
+      height: auto;
+      border-radius: 15px;
+      margin-top: 12px;
+    }
+
+    /* ✅ IMAGES — ORIGINAL SIZE */
+    .photos img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 15px;
+      margin: 12px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <div class="card">
+    <h1>🎂 Happy Birthday 🎂</h1>
+    <h2>TO MISS SAWAIRA GOBHIKAPHOOL</h2>
+    <p>Tap below for a small surprise 💖</p>
+    <button onclick="goToPage(2)">Tap for a Surprise 🎉</button>
+  </div>
+</div>
+
+<!-- PAGE 2 VIDEO -->
+<div class="page" id="page2">
+  <div class="card">
+    <h2>A little video for you 🎥</h2>
+
+    <video controls playsinline>
+      <source src="video.mp4" type="video/mp4">
+      Video not loading ❌
+    </video>
+
+    <p style="font-size:12px;opacity:0.8">
+      (SORRY BABU YE SITE JYARA EXPENSIVE NHI H BUT ILL TRY LIL BIT MUWAHHHH )
+    </p>
+
+    <button onclick="goToPage(3)">Next ➡️</button>
+  </div>
+</div>
+
+<!-- PAGE 3 PHOTOS -->
+<div class="page" id="page3">
+  <div class="card photos">
+    <h2>Our Memories 📸</h2>
+
+    
+    <img src="pic2.jpg" alt="memory 2">
+    <img src="pic3.jpg" alt="memory 3">
+
+    <p style="font-size:12px;opacity:0.8">
+      HAPPY BIRTHDAY PAGLUUUU 💖
+    </p>
+
+    <button onclick="goToPage(4)">One last thing 💌</button>
+  </div>
+</div>
+
+<!-- PAGE 4 FINAL MESSAGE -->
+<div class="page" id="page4">
+  <div class="card">
+    <h2>💖 HAPPY BIRTHDAY GADHII 💖</h2>
+    <p style="font-size:14px; line-height:1.5;">
+      First of all, I’m sorry, gadhiiiii, and happy birthday to you.<br><br>
+
+      We both know how things are and what everything means.
+      I don’t even know what to say, so let’s just leave it, okay, gadhiiiii.<br><br>
+
+      Today is your day. I truly hope you enjoy it properly,
+      spend time with your family and cousins,
+      forget all your pain, smile a lot and enjoy every moment.<br><br>
+
+      And yes… sorry for the late wish 😭🙏🏻<br><br>
+
+      Wishing you a very happy birthday,
+      <b>Bandariyaaaaaaa</b> 🥀🥰 🎂✨
+    </p>
+  </div>
+</div>
+
+<script>
+  function goToPage(num) {
+    document.querySelectorAll('.page')
+      .forEach(p => p.classList.remove('active'));
+    document.getElementById('page' + num)
+      .classList.add('active');
+  }
+</script>
+
+</body>
+</html>
